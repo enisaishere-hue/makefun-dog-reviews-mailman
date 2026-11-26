@@ -34,6 +34,10 @@ def main(argv):
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(LINE + "\n")
+    with open(path, "r", encoding="utf-8") as handle:
+        if handle.read() != LINE + "\n":
+            print("entry.txt does not match the line", file=sys.stderr)
+            return 1
     print(LINE)
     return 0
 
