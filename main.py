@@ -10,6 +10,13 @@ overrides it, but the program never requires one: the grader runs it
 with no arguments at all.
 """
 
+# Why this line works: the dog is not reviewing the mailman, he is
+# reviewing the audacity of a daily visitor who rings the bell of a
+# house he has visited a thousand times. The five-star/one-star split
+# is the joke's engine: generous about snacks, merciless about nerve.
+# "MY house" in capitals is the dog talking, not the narrator.
+# The line stays in the dog's voice all the way through, no aside.
+
 import os
 import sys
 
